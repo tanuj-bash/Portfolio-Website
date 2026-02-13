@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanuj Sunkara - clutxhg0d</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <nav>
+            <div class="logo">Tanuj Sunkara - clutxhg0d</div>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact" class="btn-pill">Get in touch →</a>
+            </div>
+        </nav>
+
+        <div class="hero-content" style="display:flex; align-items:center; justify-content:space-between; gap:2rem;">
+            <div class="hero-text" style="flex:1;">
+                <h1>Hey, I'm a <br><span class="highlight">Graphic Designer</span></h1>
+                
+                <div class="hero-stats">
+                    <div><span>01</span><p>Graphic Design</p></div>
+                    <div><span>02</span><p>Video Editing</p></div>
+                    <div><span>03</span><p>3D Art</p></div>
+                </div>
+            </div>
+
+            <div class="hero-image" style="flex:0 0 auto;">
+                <img src="images/profile.jpg" alt="Tanuj Sunkara" style="max-width:320px; width:30vw; height:auto; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.25);">
+            </div>
+        </div>
+        
+        <div class="hero-overlay"></div> 
+    </header>
+
+    <section class="dark-section" id="projects">
+        <div class="split-content">
+            <div class="left">
+                <span class="orange-text">The brands that i have worked with</span>
+                <h2>with 5+ years of experience</h2>
+            </div>
+            <div class="right">
+                <p>I'm a Graphic Designer focused on building clean, intuitive deliverables that solve real-world problems.</p>
+                <a href="#contact" class="btn-pill orange-btn">Let's Build Something →</a>
+            </div>
+        </div>
+
+        <div class="gallery">
+            <div class="card" style="background-image: url('https://images.unsplash.com/photo-1550989460-0adf9ea622e2?q=80&w=600');"></div>
+            <div class="card" style="background-image: url('https://images.unsplash.com/photo-1618331835717-801e976710b2?q=80&w=600');"></div>
+            <div class="card" style="background-image: url('https://images.unsplash.com/photo-1629196914375-f7e48f477b6d?q=80&w=600');"></div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <h2>Start a Project</h2>
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+            
+            <input type="email" name="email" placeholder="Your Email address" required>
+            <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+            <button type="submit" class="btn-pill orange-btn">Send Message</button>
+        </form>
+    </section>
+
+</body>
+</html>
